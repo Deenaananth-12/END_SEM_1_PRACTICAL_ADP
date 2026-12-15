@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Responsive Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: linear-gradient(to right, blue, skyblue);
+            padding: 30px;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .form-container {
+            background-color : white;
+            padding : 30px;
+            text-align: center;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: large;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .btn-submit {
+            background-color: green;
+            text-align: center;
+            justify-content: center;
+            font-weight: bold;
+            font-style: italic;
+            padding: 20px;
+            width: 100%;
+        }
+
+        .btn-reset {
+            background-color: red;
+            text-align: center;
+            justify-content: center;
+            font-weight: bold;
+            font-style: italic;
+            padding: 20px;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body> 
+    <div class="form-container">
+        <h1>Responsive Registration Form</h1>
+        <form>
+            <label>Name : </label>
+            <input type = "text" required > <br><br>
+
+            <label>Age : </label>
+            <input type = "number" required > <br><br>
+
+            <label>Date of Birth : </label>
+            <input type = "date" placeholder="DD-MM-YYYY" required > <br><br>
+
+            <label>Mobile Number : </label>
+            <input type = "number" required > <br><br>
+
+            <label>Email : </label>
+            <input type = "email" required > <br><br>
+
+            <label>Password : </label>
+            <input type = "password" required > <br><br>
+
+            <label>
+                <input type = "checkbox" required >
+                I accept Terms and Conditions
+            </label>
+
+            <input type = "submit" value = "SUBMIT">
+
+            <input type = "reset" value = "RESET">
+
+        </form>
+    </div>
+</body>
+</html>
